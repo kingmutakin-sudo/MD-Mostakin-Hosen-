@@ -7,7 +7,8 @@ class H(BaseHTTPRequestHandler):
 def keep_alive():
     port = int(os.environ.get("PORT", 10000))
     threading.Thread(target=lambda: HTTPServer(("0.0.0.0", port), H).serve_forever(), daemon=True).start()
-keep_alive()import urllib.request
+keep_alive()
+import urllib.request
 import urllib.parse
 import json
 import time
